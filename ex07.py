@@ -1,7 +1,7 @@
 ################################################################
 # Descrição: Criar vetor B com o somatorio de 1 ate cada valor de A.
-# Parâmetros de entrada: 20 valores inteiros para o vetor A.
-# Valores de saída: Vetor B com os somatorios correspondentes.
+# Parâmetros de entrada: 20 valores inteiros para o vetor A = 5
+# Valores de saída: Elementos do vetor B: 15;15;15;15;15;15;15;15;15;15;15;15;15;15;15;15;15;15;15;15
 # Autor: [Yume Pêgo Torres Nascimento]
 ################################################################
 

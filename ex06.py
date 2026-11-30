@@ -1,7 +1,9 @@
 ################################################################
 # Descrição: Ler 20 temperaturas e calcular menor, maior e media.
 # Parâmetros de entrada: 20 temperaturas em graus Celsius.
-# Valores de saída: Menor, maior e media das temperaturas.
+# Valores de saída: Menor temperatura: 1.00 °C
+#Maior temperatura: 20.00 °C
+#Média das temperaturas: 10.50 °C.
 # Autor: [Yume Pêgo Torres Nascimento]
 ################################################################
 

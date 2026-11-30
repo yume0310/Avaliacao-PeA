@@ -1,7 +1,8 @@
 ################################################################
 # Descrição: Contar os numeros impares e calcular seu percentual.
-# Parâmetros de entrada: 10 valores inteiros.
-# Valores de saída: Total de impares e percentual de impares.
+# Parâmetros de entrada: 1,2,3,4,5,6,7,8,9,10.
+# Valores de saída: Quantidade de números ímpares: 5
+#Percentual de números ímpares: 50.00%
 # Autor: [Yume Pêgo Torres Nascimento]
 ################################################################
 

@@ -1,7 +1,7 @@
 ################################################################
 # Descrição: Transformar os elementos do vetor A em B.
 # Parâmetros de entrada: 15 valores reais para o vetor A.
-# Valores de saída: Vetor B com os valores transformados.
+# Valores de saída: Elementos do vetor B: 1.5;1.0;4.5;2.0;7.5;3.0;10.5;4.0;13.5;5.0;16.5;6.0;19.5;7.0;22.5
 # Autor: [Yume Pêgo Torres Nascimento]
 ################################################################
 

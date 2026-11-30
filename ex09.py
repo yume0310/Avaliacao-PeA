@@ -1,7 +1,7 @@
 ################################################################
 # Descrição: Validar os vetores A e B e juntalos em C.
-# Parâmetros de entrada: 12 valores para A e 12 para B.
-# Valores de saída: Vetor C contendo 24 elementos.
+# Parâmetros de entrada: 12 valores para A= pares e 12 para B= ímpares.
+# Valores de saída: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14
 # Autor: [Yume Pêgo Torres Nascimento]
 ################################################################
 

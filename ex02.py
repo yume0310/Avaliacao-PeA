@@ -1,6 +1,6 @@
 ################################################################
 # Descrição: Calcular o total de grãos de trigo nas 64 casas.
-# Parâmetros de entrada: Nenhum.
+# Parâmetros de entrada: 18446744073709551615
 # Valores de saída: Total de grãos de trigo do tabuleiro.
 # Autor: [Yume Pêgo Torres Nascimento]
 ################################################################

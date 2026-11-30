@@ -1,7 +1,7 @@
 ################################################################
 # Descrição: Somar, calcular a media e contar valores positivos.
-# Parâmetros de entrada: Valores numericos, encerrando com negativo.
-# Valores de saída: Somatorio, media e quantidade de valores.
+# Parâmetros de entrada: 10, 20, 30, 40 e -1.
+# Valores de saída: 100.0; Total de valores lidos: 4; Média: 25.0
 # Autor: [Yume Pêgo Torres Nascimento]
 ################################################################
 

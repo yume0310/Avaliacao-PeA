@@ -1,7 +1,7 @@
 ################################################################
 # Descrição: Calcular o quociente inteiro por subtracoes.
-# Parâmetros de entrada: Dividendo e divisor.
-# Valores de saída: Quociente inteiro da divisao.
+# Parâmetros de entrada: 20;4
+# Valores de saída: 5;
 # Autor: [Yume Pêgo Torres Nascimento]
 ################################################################
 
